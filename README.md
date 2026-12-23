@@ -6,6 +6,8 @@
 
 A beginner DIY perfume recipe inspired by the notes of Santal 33 — sandalwood, cardamom, iris, violet, ambrox, leather, papyrus and cedar — with grams for a 100 g batch, mixing and maceration steps, a 21-day curing time, and a patch-test warning.
 
+Bounty: https://make.fun/bounty/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce
+
 ## Run
 
 ```sh
